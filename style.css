@@ -1,0 +1,137 @@
+/* General Styles */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+}
+
+/* Container */
+.container{
+    width:80%;
+    max-width:900px;
+    margin:40px auto;
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+h1{
+    text-align:center;
+    color:#0077cc;
+    margin-bottom:10px;
+}
+
+h2{
+    color:#444;
+    margin-bottom:10px;
+}
+
+p{
+    font-size:16px;
+    line-height:1.6;
+}
+
+/* Form */
+form{
+    margin-top:20px;
+}
+
+label{
+    font-size:18px;
+    font-weight:bold;
+}
+
+textarea{
+    width:100%;
+    height:220px;
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    resize:vertical;
+    font-size:16px;
+    margin-top:10px;
+}
+
+/* Buttons */
+button{
+    background:#0077cc;
+    color:white;
+    border:none;
+    padding:12px 24px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+/* Cards */
+.card{
+    background:#f8f9fa;
+    border-left:6px solid #0077cc;
+    padding:20px;
+    margin:20px 0;
+    border-radius:8px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.08);
+}
+
+/* Dashboard Stats */
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+.stat-box{
+    background:#0077cc;
+    color:white;
+    text-align:center;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+.stat-box h3{
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.stat-box p{
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Links */
+a{
+    text-decoration:none;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .container{
+        width:95%;
+        padding:20px;
+    }
+
+    textarea{
+        height:180px;
+    }
+
+    button{
+        width:100%;
+        margin-top:10px;
+    }
+}

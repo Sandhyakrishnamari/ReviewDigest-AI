@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReviewDigest AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📝 ReviewDigest AI</h1>
+
+    <p>AI-Powered Product Review Summarizer</p>
+
+    <form action="/summarize" method="POST">
+
+        <label><b>Enter Product Review</b></label><br><br>
+
+        <textarea
+            name="review"
+            rows="10"
+            placeholder="Paste a product review here..."
+            required></textarea>
+
+        <br><br>
+
+        <button type="submit">
+            Generate Summary
+        </button>
+
+    </form>
+
+    <br>
+
+    <a href="/dashboard">
+        <button>View Dashboard</button>
+    </a>
+
+</div>
+
+</body>
+</html>

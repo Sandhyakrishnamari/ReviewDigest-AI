@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - ReviewDigest AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📊 Review Analytics Dashboard</h1>
+
+    <div class="card">
+        <h2>Total Reviews</h2>
+        <p>{{ total }}</p>
+    </div>
+
+    <div class="card">
+        <h2>😊 Positive Reviews</h2>
+        <p>{{ positive }}</p>
+    </div>
+
+    <div class="card">
+        <h2>😐 Neutral Reviews</h2>
+        <p>{{ neutral }}</p>
+    </div>
+
+    <div class="card">
+        <h2>☹️ Negative Reviews</h2>
+        <p>{{ negative }}</p>
+    </div>
+
+    <br>
+
+    <a href="/">
+        <button>🏠 Home</button>
+    </a>
+
+</div>
+
+</body>
+</html>
